@@ -13,7 +13,7 @@ Follow the install instructions for [qmamba](https://github.com/KxSystems/qmamba
 qmamba:use`kx.qmamba
 qmamba.create "myenv"
 qmamba.activate "myenv"
-qmamba.install `SPECS`CHANNEL!(enlist "q-kx-log";enlist"kx")
+qmamba.install ([SPECS:enlist "q-kx-log";CHANNEL:enlist"kx"]); 
 .logger:use`kx.log
 ```
 
